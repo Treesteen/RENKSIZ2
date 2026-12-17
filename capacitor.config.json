@@ -1,0 +1,7 @@
+{
+  "appId": "com.renksiz.game",
+  "appName": "Renksiz",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "android": { "allowMixedContent": false }
+}
